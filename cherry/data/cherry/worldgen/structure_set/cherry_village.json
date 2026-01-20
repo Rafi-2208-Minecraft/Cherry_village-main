@@ -1,0 +1,21 @@
+{
+    "structures": [
+      {
+        "structure": "cherry:cherry_village",
+        "weight": 10
+      }
+    ],
+    "placement": {
+      "type": "minecraft:random_spread",
+      "salt": 10387312,
+      "frequency": 0.55,
+      "spacing": 34,
+      "separation": 8,
+      "spread_type": "triangular",
+      "frequency_reduction_method": "legacy_type_1",
+      "exclusion_zone": {
+        "chunk_count": 10,
+        "other_set": "minecraft:villages"
+      }
+    }
+}
